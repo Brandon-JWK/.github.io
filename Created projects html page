@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects | Brandon Kwan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <h1>Brandon Kwan</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Projects</h2>
+
+    <section class="project-card">
+      <h3>Expense Tracker Web Application</h3>
+
+      <p><strong>Problem:</strong> Users needed a clear way to manage budgets,
+      categories, and expenses in one system.</p>
+
+      <p><strong>My Role:</strong> Designed the database schema, implemented
+      backend logic, and built the frontend interface.</p>
+
+      <p><strong>Technologies:</strong> Node.js, Prisma, PostgreSQL, HTML, CSS</p>
+
+      <p><strong>Outcome:</strong> Implemented full CRUD for budgets and categories,
+      added dark mode, and improved usability.</p>
+
+      <a href="#" target="_blank">View GitHub Repository</a>
+    </section>
+
+    <section class="project-card">
+      <h3>OurDailySupplies E-Commerce System</h3>
+
+      <p><strong>Problem:</strong> Needed an online platform to support member
+      purchases, VIP features, and loyalty logic.</p>
+
+      <p><strong>My Role:</strong> Designed system flow, implemented membership
+      logic, and built backend APIs.</p>
+
+      <p><strong>Technologies:</strong> Java, JSP, SQL, MVC Architecture</p>
+
+      <p><strong>Outcome:</strong> Delivered a functional e-commerce workflow
+      with role-based features.</p>
+
+      <a href="#" target="_blank">View GitHub Repository</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Brandon Kwan</p>
+  </footer>
+
+</body>
+</html>
